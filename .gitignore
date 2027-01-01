@@ -1,0 +1,6 @@
+build/
+__pycache__/
+*.iso
+*.bin
+*.ABK
+*.wav

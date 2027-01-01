@@ -1,0 +1,78 @@
+{
+ "GARBAGE_BAG": [
+  "original/o01",
+  "original/o02",
+  "original/o03"
+ ],
+ "SHOPPING_CART": [
+  "original/o12",
+  "original/o13"
+ ],
+ "METAL_FENCE": [
+  "original/o29"
+ ],
+ "TRAFFIC_CONE": [
+  "original/o04",
+  "original/o05",
+  "original/o06"
+ ],
+ "WATER_DRUM": [
+  "original/o23",
+  "original/o24",
+  "original/o25"
+ ],
+ "OIL_DRUM": [
+  "original/o07",
+  "original/o08"
+ ],
+ "PARKING_METER": [
+  "original/o14",
+  "original/o15",
+  "original/o16"
+ ],
+ "ROAD_SIGN_METAL": [
+  "original/o14",
+  "original/o15",
+  "original/o16"
+ ],
+ "ROAD_SIGN_WOOD": [
+  "original/o17",
+  "original/o18",
+  "original/o19"
+ ],
+ "MARKET_STALL": [
+  "original/o17",
+  "original/o18",
+  "original/o19"
+ ],
+ "SANDWICH_BOARD": [
+  "original/o17",
+  "original/o18",
+  "original/o19"
+ ],
+ "SAW_HORSE": [
+  "original/o09",
+  "original/o10",
+  "original/o11"
+ ],
+ "METAL_SMALL": [
+  "original/o14",
+  "original/o15",
+  "original/o16"
+ ],
+ "METAL_BIG": [
+  "original/o14",
+  "original/o15",
+  "original/o16"
+ ],
+ "WOODBOX": [
+  "original/o26",
+  "original/o27",
+  "original/o28"
+ ],
+ "TRASHCAN": [
+  "original/o20",
+  "original/o21",
+  "original/o22"
+ ]
+}
