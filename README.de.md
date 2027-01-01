@@ -9,7 +9,7 @@ Die Idee: **Der Controller ist die Karosserie.** Schrammst du links an der Wand,
 ## Was du brauchst
 
 - Linux mit **PCSX2** 2.x (normal installiert, Flatpak ist nicht getestet)
-- Einen PS5-Controller (**DualSense**), verbunden **über Bluetooth**, nicht per Kabel
+- Einen PS5-Controller (**DualSense**), verbunden **über Bluetooth**. Per Kabel ist es nicht getestet, und das Programm sucht den Controller bisher nur über Bluetooth
 - **Dein eigenes** Need for Speed Underground, **europäische Version SLES-51967**, als `.iso`-Datei, und das BIOS deiner eigenen PS2
 
 Spieldateien sind hier keine dabei. Bitte auch nicht danach fragen.

@@ -18,7 +18,7 @@ The game is only read, never modified.
 ## What you need
 
 - Linux with a native **PCSX2** 2.x (Flatpak is untested)
-- A PS5 **DualSense connected over Bluetooth** (not by cable)
+- A PS5 **DualSense connected over Bluetooth**. A cable connection is untested, and so far the program only looks for the controller over Bluetooth
 - **Your own copy** of Need for Speed Underground, **PAL version SLES-51967**, as an `.iso` file, and your own PS2 BIOS. Other versions do not work, because the data sits elsewhere in memory
 
 No game files are included here, and please do not ask for any.
