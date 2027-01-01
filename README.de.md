@@ -6,11 +6,20 @@
 
 Die Idee: **Der Controller ist die Karosserie.** Schrammst du links an der Wand, schrammt es im linken Griff. Fährst du ein Schild um, scheppert es in deiner Hand.
 
+## Was es macht
+
+- **Stöße** dort, wo sie passieren: links, rechts, vorn oder hinten, vom leichten Antippen bis zum harten Aufprall
+- **Umfahrbare Dinge**: Schilder, Zäune, Hütchen und Tonnen spielen das Originalgeräusch des Spiels über den Controller, lauter mit dem Tempo. Der dumpfe Teil geht in die Griffe, bei schweren Dingen stärker
+- **Fahren**: Bordsteine, Kies, Rutschen, Schrammen an der Wand, Sprünge und Landungen, Gangwechsel, Nitro
+- **Trigger**: Widerstand bei Gas und Bremse, ein Ruck bei harten Stößen, leichtes Gaspedal in der Luft, Rattern bei durchdrehenden oder blockierenden Rädern
+
+Das Spiel wird nur gelesen, nie verändert.
+
 ## Was du brauchst
 
 - Linux mit **PCSX2** 2.x (normal installiert, Flatpak ist nicht getestet)
 - Einen PS5-Controller (**DualSense**), verbunden **über Bluetooth**. Per Kabel ist es nicht getestet, und das Programm sucht den Controller bisher nur über Bluetooth
-- **Dein eigenes** Need for Speed Underground, **europäische Version SLES-51967**, als `.iso`-Datei, und das BIOS deiner eigenen PS2
+- **Dein eigenes** Need for Speed Underground, **europäische Version SLES-51967**, als `.iso`-Datei, und das BIOS deiner eigenen PS2. Andere Versionen gehen nicht, weil die Daten dort an anderer Stelle im Speicher liegen
 
 Spieldateien sind hier keine dabei. Bitte auch nicht danach fragen.
 
@@ -25,7 +34,12 @@ cd underground-haptics
 ./install.sh "/weg/zu/Need for Speed Underground.iso"
 ```
 
-Das Skript fragt, bevor es Programme nachinstalliert oder dein Passwort braucht. Es stellt PCSX2 nur für dieses eine Spiel um, deine Tastenbelegung bleibt. Geänderte Dateien werden vorher gesichert (`*.before-haptics`). Die Geräusche holt es aus deiner eigenen Spieldatei, sie bleiben auf deinem Computer.
+Das Installationsskript
+1. installiert fehlende Programme (es zeigt den Befehl und fragt vorher),
+2. baut das kleine Programm für den Controller,
+3. gibt dir bei Bedarf Zugriff auf den Controller (fragt vorher),
+4. stellt PCSX2 ein: schaltet PINE an und legt nur für dieses eine Spiel ein Controller-Profil an, in dem die eigene Vibration des Emulators aus ist. Deine Tastenbelegung bleibt, geänderte Dateien werden als `*.before-haptics` gesichert,
+5. holt die Aufprallgeräusche aus deiner eigenen Spieldatei. Sie bleiben auf deinem Computer.
 
 ## Spielen
 
@@ -59,6 +73,9 @@ Die beiden Lautstärken wirken sofort, alles andere nach einem Neustart von `und
 | Vibration fühlt sich plump an | PCSX2 vibriert noch selbst. PCSX2 schließen, dann `python3 src/setup_pcsx2.py` |
 | Kein Zugriff auf den Controller | `./install.sh` mit verbundenem Controller nochmal starten, bei Schritt 3 mit `j` antworten, Controller aus- und einschalten |
 | Kein Ton | `python3 src/setup_sounds.py spiel.iso` |
+| Keine Trigger-Effekte | [dualsensectl](https://github.com/nowrep/dualsensectl) fehlt |
+
+Nur ein Programm gleichzeitig kann aus PCSX2 lesen. Schließe also andere Programme, die PINE benutzen.
 
 ## Entfernen
 
@@ -66,6 +83,10 @@ PCSX2 schließen, dann `~/.local/share/underground-haptics/app/uninstall.sh` sta
 
 ## Stand
 
-Bisher auf **einem** Computer gebaut und getestet (Linux Mint, ein DualSense). Rückmeldungen von anderen sind willkommen.
+Gebaut und getestet auf **einem** Computer (Linux Mint, ein DualSense). Dort läuft es sehr gut. Rückmeldungen von anderen sind unter „Issues“ willkommen. Die Kommentare im Programm sind auf Deutsch.
 
-Inoffizielles Fan-Projekt, ohne Verbindung zu Electronic Arts, Sony oder PCSX2. Nutzung auf eigene Gefahr. Lizenz: [MPL 2.0](LICENSE), Grundlagen: [CREDITS.md](CREDITS.md).
+## Lizenz und Danksagung
+
+Programm: [Mozilla Public License 2.0](LICENSE). Es baut auf der Arbeit anderer auf, siehe [CREDITS.md](CREDITS.md).
+
+Dies ist ein inoffizielles Fan-Projekt, ohne Verbindung zu Electronic Arts, Sony oder dem PCSX2-Team und nicht von ihnen unterstützt. „Need for Speed“, „PlayStation“ und „DualSense“ sind Marken ihrer Eigentümer. Nutzung auf eigene Gefahr.
