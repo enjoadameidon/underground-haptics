@@ -80,6 +80,10 @@ Only one program at a time can read from PCSX2, so close other tools that use PI
 
 Close PCSX2, then run `~/.local/share/underground-haptics/app/uninstall.sh`. Your game and saves are not touched.
 
+## Support
+
+This mod is free. If you enjoy it, you can support me on [Patreon](https://www.patreon.com/EnjoAdamEidon).
+
 ## State of things
 
 Built and tested on **one** computer (Linux Mint, one DualSense). It works very well there. Reports from other setups are welcome in the issues. The comments in the code are in German.

@@ -81,6 +81,10 @@ Nur ein Programm gleichzeitig kann aus PCSX2 lesen. Schließe also andere Progra
 
 PCSX2 schließen, dann `~/.local/share/underground-haptics/app/uninstall.sh` starten. Spiel und Spielstände bleiben.
 
+## Unterstützen
+
+Der Mod ist kostenlos. Wenn er dir Spaß macht, kannst du mich auf [Patreon](https://www.patreon.com/EnjoAdamEidon) unterstützen.
+
 ## Stand
 
 Gebaut und getestet auf **einem** Computer (Linux Mint, ein DualSense). Dort läuft es sehr gut. Rückmeldungen von anderen sind unter „Issues“ willkommen. Die Kommentare im Programm sind auf Deutsch.
